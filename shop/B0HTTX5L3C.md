@@ -1,5 +1,5 @@
 ---
-title: ROOBLINOS NGK Spinning Fishing Reel – 17+1 Ball Bearings, 4.8:1 Gear Ratio – 55 lb Max Drag, Aluminium Alloy Spool, Long Casting Surf Reel (NGK10000)
+title: "ROOBLINOS NGK Spinning Fishing Reel – 17+1 Ball Bearings, 4.8:1 Gear Ratio – 55 lb Max Drag, Aluminium Alloy Spool, Long Casting Surf Reel (Sizes NGK10000 & NGK12000)"
 description: ROOBLINOS NGK high-capacity spinning reel with 17+1 ball bearings, 4.8:1 ratio, 55 lbs max drag, aluminium spool and 100 m line included – saltwater surf and long casting, sizes 8000-14000, UAE Fishing Gear, AED 150
 price: AED 150
 cover: /img/B0HTTX5L3C.webp
@@ -41,7 +41,7 @@ Meet the **ROOBLINOS NGK Spinning Reel** — a high-capacity powerhouse built fo
 
 Under the hood, **17+1 ball bearings** and a **4.8:1 gear ratio** deliver silky-smooth, high-power retrieves, and the **55 lb max drag** is tuned for monster catches — think giant kingfish, guitarfish and trevally running through surf and channels. Left/right interchangeable handle, and it ships **spooled with 100 m of 3.0 line**, so it's fishing-ready the moment it lands.
 
-This listing is the **NGK10000 (AED 150)**; the NGK12000 (AED 180) plus the full NGK8000–14000 range are available on our Amazon store.
+Choose your size at checkout: **NGK10000 (AED 150)** or **NGK12000 (AED 180)** — the wider NGK8000–14000 range is described on the same Amazon listing.
 
 **Why You'll Love It**  
 - **Surf-Ready Capacity**: Long casts with braid or mono, all day without fatigue.  
