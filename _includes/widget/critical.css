@@ -91,3 +91,5 @@ h1,h2,h3,h4,h5,h6{font-family:'Manrope',sans-serif;letter-spacing:-0.5px}
 @media (max-width:900px){.digital-banner .inner{flex-direction:column;align-items:flex-start;gap:18px}}
 .text-muted{color:var(--ns-muted) !important}
 .bg-light{background-color:var(--ns-soft) !important}
+.cover-frame{border:1px solid var(--ns-line);border-radius:var(--ns-radius);overflow:hidden;background:var(--ns-soft)}
+.cover-frame img{width:100%;max-width:100%;height:auto;display:block}

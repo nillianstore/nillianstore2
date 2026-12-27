@@ -653,6 +653,8 @@ footer.ns-footer {
 .pd .lead { color: var(--ns-muted); font-size: 15.5px; line-height: 1.6; max-width: 720px; margin: 0 0 30px; }
 .pd .cover-frame { border: 1px solid var(--ns-line); border-radius: var(--ns-radius); overflow: hidden; background: var(--ns-soft); }
 .pd .cover-frame img { width: 100%; display: block; }
+.cover-frame { border: 1px solid var(--ns-line); border-radius: var(--ns-radius); overflow: hidden; background: var(--ns-soft); }
+.cover-frame img { width: 100%; max-width: 100%; height: auto; display: block; }
 .pd .hprice { font-size: 26px; font-weight: 800; margin-bottom: 16px; }
 .pd .hprice small.usd { font-weight: 600; color: var(--ns-muted); font-size: 17px; }
 .buybtn { display: block; width: 100%; text-align: center; background: var(--ns-ink); color: #fff; border-radius: 12px; padding: 15px; font-weight: 800; font-size: 16px; border: 1px solid var(--ns-ink); }
